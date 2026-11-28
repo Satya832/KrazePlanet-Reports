@@ -23,30 +23,39 @@ A blind cross-site scripting (XSS) vulnerability exists in the **Your feedback**
 <!-- Add screenshots, HTTP requests/responses, payloads, or videos that demonstrate the vulnerability. -->
 1. ClientFlow homepage and account creation link.
 
+<img width="1920" height="967" alt="1" src="https://github.com/user-attachments/assets/41fcabf0-74c8-46e0-9223-74a9d85347e6" />
 
 2. Account registration form.
 
+<img width="1920" height="968" alt="2" src="https://github.com/user-attachments/assets/963505fe-bf76-4d1e-aec2-0ad7d9fedb9d" />
 
 3. Account page showing the delete account option.
 
+<img width="1920" height="970" alt="3" src="https://github.com/user-attachments/assets/7bc38b6b-2e62-4e84-99cc-ef2730d2f7b2" />
 
 4. Feedback form containing the payload after account deletion.
 
+<img width="1920" height="968" alt="4" src="https://github.com/user-attachments/assets/08dda77e-fa82-40f9-929b-1556f75c751b" />
 
 5. Feedback submission confirmation.
 
+<img width="1920" height="967" alt="5" src="https://github.com/user-attachments/assets/8e28701b-3795-46aa-871d-136528e117e1" />
 
 6. Admin sign-in page.
 
+<img width="1920" height="968" alt="6" src="https://github.com/user-attachments/assets/14336b18-8e91-45fd-be9a-c0e214a19680" />
 
 7. Admin dashboard showing the submitted feedback.
 
+<img width="1920" height="970" alt="7" src="https://github.com/user-attachments/assets/4fe0822f-ca52-45d3-95a2-27fec4aa04fb" />
 
 8. XSS reporting dashboard showing a callback from the admin dashboard.
 
+<img width="1920" height="971" alt="8" src="https://github.com/user-attachments/assets/011da825-7c90-4fe3-9901-523d0ef29d8a" />
 
 9. Callback details showing the affected URL and captured session cookie.
 
+<img width="1920" height="972" alt="9" src="https://github.com/user-attachments/assets/d051caa7-5923-4594-9318-7b1d8824ade0" />
 
 ## Impact
 <!-- Explain what an attacker could achieve, who could be affected, and the realistic security consequences. -->
