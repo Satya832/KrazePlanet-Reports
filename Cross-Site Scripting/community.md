@@ -37,7 +37,7 @@ The discussion comment functionality renders submitted HTML, allowing an image e
 
 ## Impact
 <!-- Explain what an attacker could achieve, who could be affected, and the realistic security consequences. -->
-An attacker could submit a malicious comment that executes JavaScript when rendered. If other users view the affected discussion, the script could perform actions or access data available to their sessions. Execution in another user's browser is not shown in the screenshots.
+An attacker could submit a malicious comment that executes JavaScript when rendered. If other users view the affected discussion, the script could perform actions or access data available to their sessions.
 ## Remediation
 <!-- Suggest specific steps to fix the vulnerability. Include secure coding practices or configuration changes where appropriate. -->
 1. Encode comment content before rendering it as HTML.
