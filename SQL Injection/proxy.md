@@ -11,7 +11,7 @@ A Time-Based Blind SQL Injection vulnerability exists in the request logging mec
 A Time-Based Blind SQL Injection vulnerability exists in the request logging mechanism of the application via the `X-Forwarded-For` HTTP header. The backend server captures client IP addresses from this header and concatenates them directly into database queries without proper parameterization or input sanitization. An unauthenticated attacker can manipulate this header by supplying SQL statements with conditional delay functions like `sleep(10)`. Because the backend database executes these injected instructions directly, an attacker can infer data bit-by-bit to exfiltrate sensitive records through blind timing analysis.
 ## POC (Proof of Concept)
 <!-- Add screenshots, HTTP requests/responses, payloads, or videos that demonstrate the vulnerability. -->
-1. Burp Suite Repeater showing the time-delay payload injected into the `X-Forwarded-For` header resulting in a response latency of 10,225 ms.
+1. Burp Suite Repeater `https://proxy.pwnedbox.site/` showing the time-delay payload injected into the `X-Forwarded-For` header resulting in a response latency of 10,225 ms.
 
 <img width="1920" height="1022" alt="1" src="https://github.com/user-attachments/assets/f3c7782c-fac1-40b0-bc3a-55bba4c66b0c" />
 
