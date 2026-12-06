@@ -8,7 +8,7 @@ crAPI - SQL Injection: UNION/Error-Based via apply_coupon coupon_code
 A time-based blind SQL injection vulnerability was identified in the coupon redemption endpoint at `https://crapi-coupon-sqli.pwnedbox.site/workshop/api/shop/apply_coupon`. The application parses the `coupon_code` parameter from the JSON request body and incorporates it directly into backend database queries without adequate parameterization or sanitization. By supplying an inline subquery containing the `sleep()` function, an external user can alter query evaluation and introduce artificial execution delays on the server. The application executes the injected logic and delays the HTTP response for the specified duration, confirming that the database engine directly executes the payload despite returning a client-side error message.
 ## Steps to Reproduce
 <!-- Provide clear, numbered steps so another person can reproduce the issue. Include required requests, parameters, and actions. -->
-1. Authenticate to the application and intercept a POST request to `/workshop/api/shop/apply_coupon`.
+1. Authenticate to the application and intercept a POST request to `crapi-coupon-sqli.pwnedbox.site/workshop/api/shop/apply_coupon`.
 2. Ensure the `Content-Type` header is set to `application/json`.
 3. Supply a time-delay blind SQL injection payload in the `coupon_code` JSON parameter: `"1'XOR(select(1)from(select(sleep(10)))a)XOR'Z"`.
 4. Forward the request to the server and observe the round-trip response time.
